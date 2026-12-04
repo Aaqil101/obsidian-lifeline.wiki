@@ -16,7 +16,7 @@ Open the [Google Auth Platform](https://console.cloud.google.com/auth/overview) 
 
 - Under **Branding**, fill in the app name, a support email, and a developer contact email.
 - Add `github.com` under **Authorized domains**.
-- Set **Application home page** and **Application privacy policy link** to `https://github.com/Aaqil101/obsidian-lifeline`. The repository describes Lifeline, and its **Security and privacy** section is the policy. Google requires the policy to be hosted on the same domain as the home page. Leave **Application Terms of Service link** blank.
+- Set **Application home page** and **Application privacy policy link** to `https://github.com/Aaqil101/obsidian-lifeline`. The repository describes Lifeline, and its **Security & privacy** section is the policy. Google requires the policy to be hosted on the same domain as the home page. Leave **Application Terms of Service link** blank.
 - Under **Audience**, add yourself under **Test users**. The user type is **External**.
 
 **Important:** while the app is in *Testing* mode, Google expires refresh tokens after 7 days. Blank Branding links keep **Publish app** disabled, so the app cannot leave *Testing* until the fields above are saved. Then select **Publish app** under **Audience** and confirm.
