@@ -54,11 +54,11 @@ If `state/runtime.json` exists but `state/playlists.json` is missing, sync pause
 
 ## Wiki Source
 
-The Markdown in `wiki/` is the source for the GitHub wiki. To publish it, copy the files into a clone of `Aaqil101/obsidian-lifeline.wiki.git` at the repository root, then commit and push.
+The Markdown in `wiki/` is the source for the GitHub wiki. A push to `master` that changes `wiki/**` publishes it through `.github/workflows/wiki.yml`. The workflow mirrors the folder into `Aaqil101/obsidian-lifeline.wiki.git` and commits only when something changed.
 
-GitHub creates the `.wiki.git` repository only after the first wiki page exists. If you clone the wiki for the first time, create a Homepage on github.com first.
+`wiki/README.md` is repository-only and is excluded from the publish. `_Sidebar.md` and `_Footer.md` are the wiki layout files. Page titles come from the filenames, with hyphens shown as spaces.
 
-`_Sidebar.md` and `_Footer.md` are the wiki layout files. Page titles come from the filenames, with hyphens shown as spaces.
+Wiki edits made in the GitHub UI are not synced back automatically. Pull them into a local wiki clone, then copy them into `wiki/` if you want the repository source to match. The next publish overwrites UI edits and removes pages that exist only in the wiki.
 
 ## Hot Reload
 
